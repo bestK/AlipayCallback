@@ -24,7 +24,6 @@ import static java.lang.Thread.sleep;
 
 /**
  * Created by KAI on 2018/9/6.
- * 14979305+bestK@users.noreply.github.com
  */
 @Configuration
 @EnableWebSocketMessageBroker
