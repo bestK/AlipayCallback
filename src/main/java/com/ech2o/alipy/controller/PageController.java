@@ -6,7 +6,6 @@ import org.springframework.web.servlet.ModelAndView;
 
 /**
  * Created by KAI on 2018/9/6.
- * 14979305+bestK@users.noreply.github.com
  */
 @Controller
 public class PageController  {
